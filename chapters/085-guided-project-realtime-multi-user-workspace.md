@@ -245,3 +245,7 @@ How should the system respond if a workspace member is revoked while their app i
 - [ ] I repeat authorization checks in trusted server code.
 - [ ] I test every role and cross-workspace denial in the emulator.
 - [ ] I monitor the release and have cleanup and membership runbooks.
+
+## References
+
+- [Listen to realtime updates](https://firebase.google.com/docs/firestore/query-data/listen)

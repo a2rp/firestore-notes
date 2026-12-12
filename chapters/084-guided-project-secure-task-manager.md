@@ -236,3 +236,7 @@ What does the rule's `hasOnly` check prevent?
 - [ ] I prevent cross-user reads and writes and protect server-managed fields.
 - [ ] I test both allowed and denied cases in the emulator.
 - [ ] I handle loading, empty, offline, and error states clearly.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/manage-data/structure-data)

@@ -169,3 +169,7 @@ This query may need a composite index. Use a cursor based on the last document t
 - [ ] I account for nested data, retention, retries, and offline state.
 - [ ] I can test Rules and client behavior in a safe environment.
 - [ ] I can explain the cost and production risks of a feature before release.
+
+## References
+
+- [Firestore documentation](https://firebase.google.com/docs/firestore)

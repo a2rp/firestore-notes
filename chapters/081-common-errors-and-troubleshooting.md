@@ -160,3 +160,7 @@ What should you verify if a local test unexpectedly reaches production?
 - [ ] I use safe idempotency for writes with uncertain outcomes.
 - [ ] I use bounded backoff for retryable transient errors.
 - [ ] I add regression tests for resolved production failures.
+
+## References
+
+- [Firestore troubleshooting](https://firebase.google.com/docs/firestore/enterprise/troubleshoot-query)

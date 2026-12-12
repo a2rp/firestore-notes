@@ -190,3 +190,7 @@ Name four useful Rules tests for a private profile document.
 - [ ] I reset or isolate emulator data between tests.
 - [ ] I test direct reads, queries, field validation, and protected fields.
 - [ ] I configure CI to use the emulator and fail safely if it is unavailable.
+
+## References
+
+- [Firestore Emulator Suite: Security Rules unit tests](https://firebase.google.com/docs/rules/unit-tests)

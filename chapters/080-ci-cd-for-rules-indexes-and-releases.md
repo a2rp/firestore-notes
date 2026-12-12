@@ -165,3 +165,7 @@ What should a post-deploy check verify besides command success?
 - [ ] I deploy indexes before code that depends on them.
 - [ ] I require a review gate for production changes.
 - [ ] I verify the deployed target and monitor the release afterward.
+
+## References
+
+- [Firebase CLI reference](https://firebase.google.com/docs/cli)

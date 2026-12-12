@@ -174,3 +174,7 @@ Name a minimal set of test actors for a workspace rule suite.
 - [ ] I can estimate usage and recognize hotspots.
 - [ ] I can test with the emulator and deploy through staging.
 - [ ] I have a deletion and restore plan for nested data.
+
+## References
+
+- [Firestore query documentation](https://firebase.google.com/docs/firestore/query-data/queries)

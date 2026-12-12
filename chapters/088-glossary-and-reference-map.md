@@ -88,3 +88,7 @@ If an idea is still unclear, return to the named chapter and work through its ex
 - [ ] I can explain the purpose of indexes, cursors, Rules, transactions, listeners, and TTL.
 - [ ] I know which chapters to revisit for testing, cost, security, and deployment.
 - [ ] I can use the quiz and solved exercises to identify topics that need another review.
+
+## References
+
+- [Firestore documentation](https://firebase.google.com/docs/firestore)

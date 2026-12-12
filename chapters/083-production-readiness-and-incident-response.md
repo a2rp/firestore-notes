@@ -168,3 +168,7 @@ Why can a restore bring back data that was intentionally deleted after the recov
 - [ ] I know how to contain security, cost, and availability incidents safely.
 - [ ] I preserve evidence and follow organizational communication procedures.
 - [ ] I verify rules, indexes, and dependent systems after recovery.
+
+## References
+
+- [Firestore monitoring](https://firebase.google.com/docs/firestore/monitor-usage)

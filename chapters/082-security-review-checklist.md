@@ -150,3 +150,7 @@ Name four denial cases a Rules test suite should cover.
 - [ ] Secrets and unnecessary private data are not exposed.
 - [ ] Allowed and denied tests run in CI before production deployment.
 - [ ] Monitoring and a safe incident response path exist.
+
+## References
+
+- [Firestore Security Rules overview](https://firebase.google.com/docs/firestore/security/overview)

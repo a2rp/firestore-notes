@@ -154,3 +154,7 @@ What should be an abort condition in a load test?
 - [ ] I ramp traffic gradually and monitor abort conditions.
 - [ ] I measure tail latency, errors, listeners, hot keys, and cost.
 - [ ] I repeat tests after changes and record reproducible results.
+
+## References
+
+- [Firestore best practices](https://firebase.google.com/docs/firestore/best-practices)
