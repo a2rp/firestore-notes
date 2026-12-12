@@ -159,3 +159,7 @@ Preferences are a small map and favorite genres are a bounded list. Reading hist
 - [ ] I update only the nested field I intend to change.
 - [ ] I understand concurrent whole-array writes can overwrite changes.
 - [ ] I move growing or independently managed items into documents.
+
+## References
+
+- [Firestore data types](https://firebase.google.com/docs/firestore/manage-data/data-types)

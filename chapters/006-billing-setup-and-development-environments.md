@@ -153,3 +153,7 @@ Is multiplying estimated reads by a price enough to forecast a bill?
 - [ ] Budget alerts reach someone who can respond.
 - [ ] I understand that an alert is not automatically a hard spending cap.
 - [ ] My app avoids unnecessary reads without relaxing authorization.
+
+## References
+
+- [Firestore pricing](https://firebase.google.com/docs/firestore/pricing)

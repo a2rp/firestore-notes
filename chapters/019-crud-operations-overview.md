@@ -130,3 +130,7 @@ Rules should verify ownership and allowed fields on create/update, and the appli
 - [ ] I update only intended fields and understand method semantics.
 - [ ] I plan cleanup beyond deleting one document.
 - [ ] I handle asynchronous errors and enforce access outside the UI.
+
+## References
+
+- [Add and manage data](https://firebase.google.com/docs/firestore/manage-data/add-data)

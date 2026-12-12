@@ -130,3 +130,7 @@ This is appropriate if the counter is for simple event tracking and its authoriz
 - [ ] I distinguish field deletion from a null value.
 - [ ] I know transforms do not enforce full business rules or authorization.
 - [ ] I use transactions for conditional read-dependent updates.
+
+## References
+
+- [Add data to Firestore](https://firebase.google.com/docs/firestore/manage-data/add-data)

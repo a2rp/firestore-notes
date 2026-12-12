@@ -150,3 +150,7 @@ This is one possible model. If lesson notes need to be grouped with a course or 
 - [ ] I choose document IDs intentionally.
 - [ ] I keep document fields consistent for similar records.
 - [ ] I place growing or independently queried data in separate documents.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/data-model)

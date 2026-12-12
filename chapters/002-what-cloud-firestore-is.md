@@ -127,3 +127,7 @@ The listener provides live updates, while Authentication and Rules decide who ma
 - [ ] I can distinguish a one-time read from a realtime listener.
 - [ ] I know Firestore is one service among several Firebase services.
 - [ ] I can name a case where a relational database or search service may fit better.
+
+## References
+
+- [Cloud Firestore overview](https://firebase.google.com/docs/firestore)

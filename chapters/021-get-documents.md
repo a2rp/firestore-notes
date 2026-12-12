@@ -176,3 +176,7 @@ The combined filter and ordering may require a composite index. Security rules m
 - [ ] I preserve document IDs when mapping results into UI data.
 - [ ] I know one-time reads do not keep the screen synchronized.
 - [ ] I constrain queries to match the security rules and screen needs.
+
+## References
+
+- [Get data from Cloud Firestore](https://firebase.google.com/docs/firestore/query-data/get-data)

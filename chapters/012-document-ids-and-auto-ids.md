@@ -138,3 +138,7 @@ Use an authenticated UID for a user's unique profile, generated IDs for check-in
 - [ ] I store timestamps when ordering matters instead of relying on generated IDs.
 - [ ] I never put secrets in document IDs or treat IDs as permission checks.
 - [ ] I avoid duplicate ID fields unless they provide a clear benefit.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/data-model)

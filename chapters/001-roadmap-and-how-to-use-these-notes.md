@@ -122,3 +122,7 @@ If a chapter is large, split it over two sessions. Understanding and testing mat
 - [ ] I will try exercises before reading the solutions.
 - [ ] I understand that snippets need adaptation and testing.
 - [ ] I will keep production credentials and real user data out of experiments.
+
+## References
+
+- [Cloud Firestore documentation](https://firebase.google.com/docs/firestore)

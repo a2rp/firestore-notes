@@ -146,3 +146,7 @@ The small settings map belongs on the recipe. Steps can be an array if the list 
 - [ ] I know parent reads do not automatically fetch child documents.
 - [ ] I plan explicit cleanup because parent deletion does not cascade.
 - [ ] I write rules for child data rather than assuming the path protects it.
+
+## References
+
+- [Firestore data model](https://firebase.google.com/docs/firestore/data-model)

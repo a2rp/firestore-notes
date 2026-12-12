@@ -155,3 +155,7 @@ If the article is missing or either write is denied, the batch fails as a group.
 - [ ] I await the batch commit and handle its result.
 - [ ] I know multiple batches are not globally atomic.
 - [ ] I check current limits before bulk-writing large datasets.
+
+## References
+
+- [Batched writes](https://firebase.google.com/docs/firestore/manage-data/transactions#batched-writes)

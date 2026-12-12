@@ -140,3 +140,7 @@ Use `getDocs` or `onSnapshot` based on whether the screen needs live changes. Ru
 - [ ] I do not expect joins from document references.
 - [ ] I constrain queries to satisfy security rules.
 - [ ] I choose intentionally between a one-time read and a listener.
+
+## References
+
+- [Query data](https://firebase.google.com/docs/firestore/query-data/queries)

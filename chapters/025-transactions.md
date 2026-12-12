@@ -146,3 +146,7 @@ For a real booking, create a reservation document in the same transaction and us
 - [ ] I distinguish a transaction from a write batch.
 - [ ] I account for online coordination, contention, and current limits.
 - [ ] I design idempotent handling for external actions after commit.
+
+## References
+
+- [Transactions](https://firebase.google.com/docs/firestore/manage-data/transactions)

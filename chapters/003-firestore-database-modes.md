@@ -117,3 +117,7 @@ Why record the database mode and edition in project setup notes?
 - [ ] I will check current mode, SDK support, and pricing before production.
 - [ ] I will select an advanced option to meet a real requirement, not as a guess.
 - [ ] I can explain why mode selection affects architecture and migration.
+
+## References
+
+- [Choose a Firestore mode](https://firebase.google.com/docs/firestore/enterprise/choose-an-edition)

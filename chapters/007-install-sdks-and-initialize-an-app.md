@@ -163,3 +163,7 @@ Import db from this module in the application's data layer. Keep real project id
 - [ ] I know client config is not database authorization.
 - [ ] Admin credentials are kept out of all client bundles.
 - [ ] The intended project ID is explicit in every environment.
+
+## References
+
+- [Add Firebase to your app](https://firebase.google.com/docs/web/setup)

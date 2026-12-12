@@ -193,3 +193,7 @@ The app should catch errors when calling the function. Rules must verify the aut
 - [ ] I retain the generated document reference when needed.
 - [ ] I await writes and handle failures.
 - [ ] I enforce security and trusted values beyond client-side validation.
+
+## References
+
+- [Add data to Cloud Firestore](https://firebase.google.com/docs/firestore/manage-data/add-data)

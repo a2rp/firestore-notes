@@ -134,3 +134,7 @@ For large workspaces, process asynchronously instead of making a client wait for
 - [ ] I account for files and denormalized copies outside Firestore.
 - [ ] I distinguish soft deletion from permanent erasure.
 - [ ] I protect destructive workflows and make large cleanup retry-safe.
+
+## References
+
+- [Delete data](https://firebase.google.com/docs/firestore/manage-data/delete-data)

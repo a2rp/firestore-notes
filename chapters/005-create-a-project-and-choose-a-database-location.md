@@ -135,3 +135,7 @@ Should the Firebase project name or project ID be used to verify the app environ
 - [ ] Development and production data are separated.
 - [ ] I understand that database location is a consequential choice.
 - [ ] I have reviewed the starting rules and current billing settings.
+
+## References
+
+- [Create a Cloud Firestore database](https://firebase.google.com/docs/firestore/quickstart)

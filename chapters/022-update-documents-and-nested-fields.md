@@ -167,3 +167,7 @@ Handle errors in the caller. Rules should verify that the user updates only thei
 - [ ] I update nested map fields without erasing siblings.
 - [ ] I use transforms where appropriate and understand their limits.
 - [ ] I protect ownership and server-controlled fields in rules.
+
+## References
+
+- [Update data](https://firebase.google.com/docs/firestore/manage-data/add-data#update-data)

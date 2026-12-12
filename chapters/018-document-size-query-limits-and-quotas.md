@@ -145,3 +145,7 @@ Query notifications ordered by `createdAt` descending with a limit of 20, then p
 - [ ] I understand indexes, requests, transactions, and quotas have limits too.
 - [ ] I treat billing alerts as notifications rather than automatic caps.
 - [ ] I verify current limits for my database mode before production.
+
+## References
+
+- [Firestore quotas and limits](https://firebase.google.com/docs/firestore/quotas)

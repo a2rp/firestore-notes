@@ -140,3 +140,7 @@ Why should production rule edits go through review?
 - [ ] I know that console access is privileged and differs from client rules.
 - [ ] I know deleting a parent document does not delete descendants.
 - [ ] I use test records in development and source control for production changes.
+
+## References
+
+- [Firebase console](https://firebase.google.com/docs/projects/learn-more)

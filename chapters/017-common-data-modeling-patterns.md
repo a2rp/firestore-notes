@@ -159,3 +159,7 @@ Create one activity document for each event, with an indexed timestamp and pagin
 - [ ] I recognize feed copies and summaries as denormalized read models.
 - [ ] I account for counter contention and retry idempotency.
 - [ ] I include access, retention, and deletion behavior in the design.
+
+## References
+
+- [Firestore data structure](https://firebase.google.com/docs/firestore/manage-data/structure-data)

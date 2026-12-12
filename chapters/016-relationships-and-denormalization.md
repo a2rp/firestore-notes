@@ -166,3 +166,7 @@ Store the buyer ID and timestamp on the order for filtering and ordering. Store 
 - [ ] I distinguish a canonical value from a deliberate snapshot or copied read field.
 - [ ] I define how denormalized data changes over time.
 - [ ] I enforce relationship-based access in security rules or trusted server code.
+
+## References
+
+- [Structure data in Firestore](https://firebase.google.com/docs/firestore/manage-data/structure-data)

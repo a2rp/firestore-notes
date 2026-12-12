@@ -131,3 +131,7 @@ Should an app use both Firestore and Realtime Database by default?
 - [ ] I can identify a need for SQL joins or Realtime Database presence.
 - [ ] I compare real access patterns and costs before choosing.
 - [ ] I avoid adding databases without a clear feature reason.
+
+## References
+
+- [Firestore and Realtime Database](https://firebase.google.com/docs/database/rtdb-vs-firestore)

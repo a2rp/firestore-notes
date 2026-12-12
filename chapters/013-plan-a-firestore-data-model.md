@@ -174,3 +174,7 @@ Using the student ID as the submission document ID gives one submission slot per
 - [ ] I separate unbounded data from parent documents.
 - [ ] I understand the consistency cost of duplicated fields.
 - [ ] I plan indexes, rules, deletion, and pagination with the model.
+
+## References
+
+- [Choose a data structure](https://firebase.google.com/docs/firestore/manage-data/structure-data)
