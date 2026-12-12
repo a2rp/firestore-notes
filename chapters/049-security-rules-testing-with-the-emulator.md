@@ -171,3 +171,7 @@ Add tests for update, delete, malformed writes, and owner-constrained queries. C
 - [ ] I seed fixtures separately from the requests under test.
 - [ ] I test owner, stranger, anonymous, and malformed cases.
 - [ ] I test actual query shapes and clean up emulator state.
+
+## References
+
+- [Test Security Rules](https://firebase.google.com/docs/rules/unit-tests)

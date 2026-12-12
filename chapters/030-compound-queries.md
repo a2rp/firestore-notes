@@ -151,3 +151,7 @@ The exact combination may require a composite index and must satisfy current que
 - [ ] I manage index configuration with the application.
 - [ ] I keep query constraints and security rules aligned.
 - [ ] I distinguish index, query-limit, and permission errors.
+
+## References
+
+- [Firestore queries](https://firebase.google.com/docs/firestore/query-data/queries)

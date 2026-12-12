@@ -153,3 +153,7 @@ Add `orderBy` and `limit` for the UI, then paginate. A composite index may be re
 - [ ] I account for missing fields and type consistency.
 - [ ] I expect composite indexes for some combinations.
 - [ ] I shape queries to satisfy security rules and current operator limits.
+
+## References
+
+- [Query data](https://firebase.google.com/docs/firestore/query-data/queries)

@@ -115,3 +115,7 @@ This is incomplete for a production profile. Add validation so updates can chang
 - [ ] I distinguish existing data from proposed data in rules.
 - [ ] I constrain queries to match the intended access policy.
 - [ ] I do not rely on client navigation or user-editable roles for security.
+
+## References
+
+- [Rules and authentication](https://firebase.google.com/docs/firestore/security/rules-conditions#authentication)

@@ -116,3 +116,7 @@ Can a client transaction complete as an offline transaction?
 - [ ] I use smaller independently updated documents where appropriate.
 - [ ] I use transactions only for online server-coordinated conditions.
 - [ ] I make retries idempotent and provide conflict UX for important edits.
+
+## References
+
+- [Offline data](https://firebase.google.com/docs/firestore/manage-data/enable-offline)

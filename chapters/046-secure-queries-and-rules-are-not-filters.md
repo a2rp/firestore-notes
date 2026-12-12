@@ -115,3 +115,7 @@ What extra concern applies to a collection-group query?
 - [ ] I include the same scope constraints required by rules.
 - [ ] I protect query-critical fields such as owner and workspace IDs.
 - [ ] I test exact allowed and denied query shapes in the emulator.
+
+## References
+
+- [Secure queries](https://firebase.google.com/docs/firestore/security/rules-query)

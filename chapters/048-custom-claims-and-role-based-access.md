@@ -117,3 +117,7 @@ When is a membership document often better than a custom claim?
 - [ ] Rules check `request.auth.token` and deny missing claims.
 - [ ] I account for ID-token refresh and revocation timing.
 - [ ] I use membership documents for large or workspace-specific roles.
+
+## References
+
+- [Custom claims](https://firebase.google.com/docs/auth/admin/custom-claims)

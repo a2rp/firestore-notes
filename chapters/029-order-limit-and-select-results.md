@@ -149,3 +149,7 @@ Why should a large activity feed use both a limit and pagination?
 - [ ] I use limits to bound result pages.
 - [ ] I distinguish UI-level field selection from database projection.
 - [ ] I verify projection support for the exact SDK and database mode.
+
+## References
+
+- [Order and limit data](https://firebase.google.com/docs/firestore/query-data/order-limit-data)

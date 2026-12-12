@@ -108,3 +108,7 @@ Are server indexes and local cache indexes the same thing?
 - [ ] I show stale/pending state when freshness matters.
 - [ ] I consider shared-device privacy before enabling persistent Web cache.
 - [ ] I do not treat the cache as a backup or server-authoritative state.
+
+## References
+
+- [Access data offline](https://firebase.google.com/docs/firestore/manage-data/enable-offline)

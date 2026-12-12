@@ -122,3 +122,7 @@ Can a server endpoint provide offline persistence to a mobile client automatical
 - [ ] I remember server SDKs bypass Firestore Security Rules.
 - [ ] I authenticate and authorize every server endpoint.
 - [ ] I communicate offline pending state and measure latency/cost tradeoffs.
+
+## References
+
+- [Server client libraries](https://firebase.google.com/docs/firestore/client/libraries)

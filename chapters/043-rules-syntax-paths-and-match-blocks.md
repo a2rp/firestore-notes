@@ -153,3 +153,7 @@ The path is `/workspaces/{workspaceId}/tasks/{taskId}`. The example allow condit
 - [ ] I know subcollections need explicit rules.
 - [ ] I understand recursive wildcard and overlapping-rule behavior.
 - [ ] I rely on explicit allow conditions and test the full path set.
+
+## References
+
+- [Security Rules structure](https://firebase.google.com/docs/rules/rules-language)

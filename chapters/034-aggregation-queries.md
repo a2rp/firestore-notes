@@ -135,3 +135,7 @@ Handle network and permission errors. The combined query may need an index. Rule
 - [ ] I understand aggregation still scans index entries and has cost/latency.
 - [ ] I know read-time aggregation is not an offline realtime listener.
 - [ ] I choose between read-time aggregate and maintained summary based on workload.
+
+## References
+
+- [Aggregation queries](https://firebase.google.com/docs/firestore/query-data/aggregation-queries)

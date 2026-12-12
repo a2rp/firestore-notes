@@ -114,3 +114,7 @@ Why can an array plus many composite indexes be risky?
 - [ ] I keep indexes and field overrides in source control.
 - [ ] I exempt unqueried large fields only after checking query needs.
 - [ ] I know indexes support queries but do not authorize them.
+
+## References
+
+- [Firestore indexes](https://firebase.google.com/docs/firestore/query-data/indexing)

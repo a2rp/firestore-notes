@@ -164,3 +164,7 @@ The overload/options shape should match the installed SDK version. Do not treat 
 - [ ] I handle errors without endless retry loops.
 - [ ] I use `fromCache` and `hasPendingWrites` only for sync UX.
 - [ ] I enable metadata events only when the screen needs them.
+
+## References
+
+- [Detach a listener](https://firebase.google.com/docs/firestore/query-data/listen#detach_a_listener)

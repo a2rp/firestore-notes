@@ -122,3 +122,7 @@ Can client-side form validation replace rules validation?
 - [ ] I validate data and field changes on writes.
 - [ ] I constrain queries because rules are not filters.
 - [ ] I test both allowed and denied cases before deployment.
+
+## References
+
+- [Firestore Security Rules](https://firebase.google.com/docs/firestore/security/get-started)

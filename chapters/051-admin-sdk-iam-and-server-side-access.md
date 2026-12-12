@@ -107,3 +107,7 @@ Do server transactions automatically validate Security Rules?
 - [ ] I keep credentials out of client apps and repositories.
 - [ ] I use least-privilege IAM and managed identities where possible.
 - [ ] I test privileged endpoints and keep server-only data inaccessible to clients.
+
+## References
+
+- [Firestore server client libraries](https://firebase.google.com/docs/firestore/client/libraries)

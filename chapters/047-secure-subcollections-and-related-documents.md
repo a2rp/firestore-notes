@@ -126,3 +126,7 @@ Does a rule lookup of a user's profile automatically include that profile in a t
 - [ ] I use `exists`, `get`, or `getAfter` only when needed.
 - [ ] I respect rule lookup limits and test query paths.
 - [ ] I prevent users from self-granting membership or privileges.
+
+## References
+
+- [Firestore Security Rules](https://firebase.google.com/docs/firestore/security/get-started)

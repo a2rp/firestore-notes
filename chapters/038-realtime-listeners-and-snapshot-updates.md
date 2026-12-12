@@ -163,3 +163,7 @@ The query may need a composite index. Rules must permit only the user's tasks. T
 - [ ] I understand a removed query result may merely stop matching.
 - [ ] I unsubscribe on view disposal and account changes.
 - [ ] I handle listener errors and monitor read/bandwidth impact.
+
+## References
+
+- [Listen to realtime updates](https://firebase.google.com/docs/firestore/query-data/listen)

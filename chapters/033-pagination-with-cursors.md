@@ -157,3 +157,7 @@ After each page, store its final document snapshot as the next cursor. If a page
 - [ ] I keep ordering and filters identical across pages.
 - [ ] I reset pagination when the query changes.
 - [ ] I account for new records arriving while the user browses.
+
+## References
+
+- [Paginate query results](https://firebase.google.com/docs/firestore/query-data/query-cursors)

@@ -126,3 +126,7 @@ Why measure with representative data instead of only a tiny development collecti
 - [ ] I balance read efficiency against index write overhead.
 - [ ] I make deliberate, repairable denormalization choices.
 - [ ] I measure real query behavior and verify security after tuning.
+
+## References
+
+- [Firestore best practices](https://firebase.google.com/docs/firestore/best-practices)

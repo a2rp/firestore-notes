@@ -124,3 +124,7 @@ Is a geohash harmless public data because it is not a direct address?
 - [ ] I calculate exact distance and filter false positives.
 - [ ] I understand reads outside the radius can still cost money.
 - [ ] I protect location data and verify current edition capabilities.
+
+## References
+
+- [Geo queries](https://firebase.google.com/docs/firestore/solutions/geoqueries)

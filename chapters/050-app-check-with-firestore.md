@@ -112,3 +112,7 @@ Can App Check prevent every abuse request from a compromised legitimate app?
 - [ ] I choose a provider appropriate to each platform.
 - [ ] I monitor valid traffic before enforcing.
 - [ ] I protect debug tokens and separate dev configuration from production.
+
+## References
+
+- [App Check with Cloud Firestore](https://firebase.google.com/docs/app-check/web/firestore)

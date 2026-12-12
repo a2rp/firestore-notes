@@ -167,3 +167,7 @@ If a user may update `title`, should rules trust that the client form sends a st
 - [ ] I understand old versus proposed data on update.
 - [ ] I allowlist changed fields and protect server-owned values.
 - [ ] I test malformed and unauthorized writes in the emulator.
+
+## References
+
+- [Rules conditions](https://firebase.google.com/docs/firestore/security/rules-conditions)

@@ -135,3 +135,7 @@ The query may need a collection-group composite index. Each task must have consi
 - [ ] I include fields needed for global filtering and ordering.
 - [ ] I configure group-scoped indexes and test rules for the exact query.
 - [ ] I use collection groups only when their cross-parent behavior is needed.
+
+## References
+
+- [Collection group queries](https://firebase.google.com/docs/firestore/query-data/queries#collection-group-query)

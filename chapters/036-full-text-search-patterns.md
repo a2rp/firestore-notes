@@ -124,3 +124,7 @@ What should happen if a search result points to a deleted Firestore document?
 - [ ] I distinguish prefix matching from full-text search.
 - [ ] I synchronize a dedicated search index through retry-safe trusted code.
 - [ ] I enforce authorization independently from search results.
+
+## References
+
+- [Full-text search](https://firebase.google.com/docs/firestore/solutions/search)
