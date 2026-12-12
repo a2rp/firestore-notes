@@ -136,3 +136,7 @@ Name two safe mitigations for a sudden read spike.
 - [ ] I use bounded retries only for retryable operations.
 - [ ] I monitor both operational trends and billing reports.
 - [ ] I have owners and safe actions for quota and spending alerts.
+
+## References
+
+- [Firestore quotas and limits](https://firebase.google.com/docs/firestore/quotas)

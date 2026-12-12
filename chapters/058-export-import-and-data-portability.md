@@ -107,3 +107,7 @@ Is an analytics dataset automatically a tested Firestore restore backup?
 - [ ] I explicitly include needed collection groups and subcollections.
 - [ ] I deploy indexes/configuration separately from document exports.
 - [ ] I protect export files and verify portability/type handling.
+
+## References
+
+- [Import and export data](https://firebase.google.com/docs/firestore/manage-data/export-import)

@@ -169,3 +169,7 @@ Should an index be deleted immediately because the current main branch has no ma
 - [ ] I wait for indexes to become ready before releasing dependent code.
 - [ ] I keep console-created configuration synchronized with repository files.
 - [ ] I investigate usage before deleting an index.
+
+## References
+
+- [Manage indexes](https://firebase.google.com/docs/firestore/query-data/indexing)

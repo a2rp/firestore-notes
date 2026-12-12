@@ -128,3 +128,7 @@ Do managed exports include index definitions?
 - [ ] I handle live writes during backfill and cutover.
 - [ ] I validate counts, types, indexes, and application behavior after migration.
 - [ ] I use least-privilege server credentials and protect migration logs.
+
+## References
+
+- [Bulk data loading](https://firebase.google.com/docs/firestore/manage-data/bulk-data-loading)

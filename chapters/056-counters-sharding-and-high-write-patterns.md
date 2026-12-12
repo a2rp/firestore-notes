@@ -111,3 +111,7 @@ When might a periodic counter summary be acceptable?
 - [ ] I make trigger-based counter changes idempotent.
 - [ ] I preserve event-level records when the product needs identity/history.
 - [ ] I define freshness and reconciliation for maintained summaries.
+
+## References
+
+- [Distributed counters](https://firebase.google.com/docs/firestore/solutions/counters)

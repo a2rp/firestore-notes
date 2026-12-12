@@ -161,3 +161,7 @@ The API accepts an operation only when the caller owns the session, the status a
 - [ ] I can explain why application logic must enforce immediate expiry.
 - [ ] I will protect expiration fields and handle subcollections separately.
 - [ ] I will check retention policy, costs, indexes, and deletion triggers before enabling TTL.
+
+## References
+
+- [TTL policies](https://firebase.google.com/docs/firestore/ttl)

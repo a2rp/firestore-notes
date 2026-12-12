@@ -168,3 +168,7 @@ What is the benefit of a restartable deletion job?
 - [ ] I can distinguish deletion, anonymization, and pseudonymization.
 - [ ] I will make large deletion workflows secure, observable, and restartable.
 - [ ] I will align retention and consent behavior with reviewed product requirements.
+
+## References
+
+- [Firebase privacy and security](https://firebase.google.com/support/privacy)

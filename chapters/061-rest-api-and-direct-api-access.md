@@ -185,3 +185,7 @@ Why should an application avoid retrying every `400` response automatically?
 - [ ] I can distinguish authentication from authorization.
 - [ ] I know REST does not bypass rules, indexes, or query constraints.
 - [ ] I can choose between an SDK, REST, and a trusted server library based on the job.
+
+## References
+
+- [Firestore REST API](https://firebase.google.com/docs/firestore/use-rest-api)

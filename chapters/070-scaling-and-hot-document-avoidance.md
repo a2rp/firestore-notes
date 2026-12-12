@@ -141,3 +141,7 @@ Would sharding a global counter solve the problem of all users updating one inve
 - [ ] I will review sequential indexed fields and unnecessary index fanout.
 - [ ] I will ramp traffic and migrations gradually.
 - [ ] I will preserve data correctness while optimizing contention.
+
+## References
+
+- [Firestore best practices](https://firebase.google.com/docs/firestore/best-practices)

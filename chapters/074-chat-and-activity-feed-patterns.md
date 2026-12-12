@@ -147,3 +147,7 @@ If a message contains an image, where should the image bytes normally live?
 - [ ] I understand personalized feed fanout trades more writes for faster reads.
 - [ ] I scope and clean up listeners.
 - [ ] I plan attachment access and recursive deletion explicitly.
+
+## References
+
+- [Firestore data structure](https://firebase.google.com/docs/firestore/manage-data/structure-data)

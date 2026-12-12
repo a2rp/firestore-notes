@@ -162,3 +162,7 @@ Can the app assume payment and inventory writes belong in one Firestore transact
 - [ ] I keep inventory, order, and reservation transitions consistent.
 - [ ] I separate payment and other external calls from Firestore transactions.
 - [ ] I monitor contention and preserve correctness while scaling.
+
+## References
+
+- [Firestore transactions](https://firebase.google.com/docs/firestore/manage-data/transactions)

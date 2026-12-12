@@ -158,3 +158,7 @@ What should a rule prevent when a task already belongs to tenant A?
 - [ ] I prevent tenant ID changes and cross-tenant writes.
 - [ ] I isolate caches, exports, jobs, and cleanup by tenant.
 - [ ] I test cross-tenant denial cases, not only successful access.
+
+## References
+
+- [Firestore Security Rules](https://firebase.google.com/docs/firestore/security/get-started)

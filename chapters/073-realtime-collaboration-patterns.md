@@ -159,3 +159,7 @@ What should happen to a workspace listener when the user leaves that workspace?
 - [ ] I understand basic listeners do not merge rich-text edits automatically.
 - [ ] I secure workspace membership in rules and backend endpoints.
 - [ ] I show pending offline state and revalidate sensitive actions.
+
+## References
+
+- [Realtime listeners](https://firebase.google.com/docs/firestore/query-data/listen)

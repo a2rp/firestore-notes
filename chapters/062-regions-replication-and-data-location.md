@@ -141,3 +141,7 @@ Why is testing with `ping` alone not enough to compare two database locations?
 - [ ] I know to locate users, compute, and dependent services together thoughtfully.
 - [ ] I know to decide before provisioning because the location cannot be changed in place.
 - [ ] I understand a database location alone does not guarantee full data residency compliance.
+
+## References
+
+- [Firestore locations](https://firebase.google.com/docs/firestore/locations)

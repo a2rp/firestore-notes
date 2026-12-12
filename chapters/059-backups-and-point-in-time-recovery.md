@@ -110,3 +110,7 @@ What is a restore drill?
 - [ ] I know which settings must be restored separately.
 - [ ] I have a runbook, least-privilege access, and tested restore process.
 - [ ] I account for retention of deleted data in backups.
+
+## References
+
+- [Firestore backups](https://firebase.google.com/docs/firestore/backups)

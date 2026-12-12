@@ -145,3 +145,7 @@ What should a team decide before committing `.firebaserc` to a public template?
 - [ ] I keep secrets out of Firebase configuration files and client builds.
 - [ ] I explicitly select both the project and database where relevant.
 - [ ] I configure CI with least privilege and an auditable deployment target.
+
+## References
+
+- [Firebase CLI project aliases](https://firebase.google.com/docs/cli#project_aliases)

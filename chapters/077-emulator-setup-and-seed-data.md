@@ -152,3 +152,7 @@ Why should seed data avoid real customer records?
 - [ ] I use synthetic, deterministic seed data.
 - [ ] I understand import can replace emulator state.
 - [ ] I do not treat emulator behavior as a production load or billing guarantee.
+
+## References
+
+- [Firestore Emulator](https://firebase.google.com/docs/emulator-suite/connect_firestore)

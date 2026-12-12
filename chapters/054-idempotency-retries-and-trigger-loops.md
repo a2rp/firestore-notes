@@ -117,3 +117,7 @@ How can an old event overwrite newer derived data?
 - [ ] I keep external effects out of retried transaction callbacks.
 - [ ] I use an outbox or equivalent for durable side effects.
 - [ ] I protect against loops, stale events, and permanently failed work.
+
+## References
+
+- [Cloud Functions retries](https://firebase.google.com/docs/functions/retries)

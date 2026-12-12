@@ -122,3 +122,7 @@ How can an email notification avoid duplicate sends on retried invocations?
 - [ ] I design handlers for repeated and out-of-order events.
 - [ ] I prevent loops and secure privileged Admin SDK writes.
 - [ ] I test triggers and side effects in the emulator.
+
+## References
+
+- [Firestore events in Cloud Functions](https://firebase.google.com/docs/functions/firestore-events)

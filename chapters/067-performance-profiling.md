@@ -145,3 +145,7 @@ Why is one latency measurement not enough to declare a performance improvement?
 - [ ] I use Query Explain only where the query API supports it.
 - [ ] I compare repeated measurements under realistic conditions.
 - [ ] I change one important factor at a time and verify user impact.
+
+## References
+
+- [Firestore performance](https://firebase.google.com/docs/firestore/best-practices)

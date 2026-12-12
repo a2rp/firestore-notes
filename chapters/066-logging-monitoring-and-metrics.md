@@ -141,3 +141,7 @@ What should an operational alert include besides a threshold?
 - [ ] I will keep secrets and unnecessary personal data out of logs.
 - [ ] I will create actionable alerts with clear owners and runbooks.
 - [ ] I will compare metrics before and after releases.
+
+## References
+
+- [Monitor Firestore activity](https://firebase.google.com/docs/firestore/monitor-usage)

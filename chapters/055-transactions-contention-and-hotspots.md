@@ -111,3 +111,7 @@ What should a load test measure for a high-contention workflow?
 - [ ] I choose between transforms, transactions, and distributed writes based on invariants and volume.
 - [ ] I consider index write patterns as well as document writes.
 - [ ] I measure concurrency in a representative environment before redesigning.
+
+## References
+
+- [Transaction contention](https://firebase.google.com/docs/firestore/transaction-data-contention)

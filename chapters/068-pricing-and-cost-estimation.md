@@ -150,3 +150,7 @@ What should you do if usage dashboard totals differ from a bill?
 - [ ] I check current pricing for the actual edition and location.
 - [ ] I use billing reports for financial totals and usage charts for trends.
 - [ ] I understand budget alerts notify but do not automatically stop all usage.
+
+## References
+
+- [Firestore pricing](https://firebase.google.com/docs/firestore/pricing)

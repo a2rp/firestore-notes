@@ -144,3 +144,7 @@ Why should a cache key include tenant or account context in a multi-tenant app?
 - [ ] I do not use stale caches as the authority for critical permissions or inventory.
 - [ ] I consider shared-device persistence and tenant-aware cache keys.
 - [ ] I have a freshness or invalidation policy for each important data type.
+
+## References
+
+- [Firestore offline persistence](https://firebase.google.com/docs/firestore/manage-data/enable-offline)

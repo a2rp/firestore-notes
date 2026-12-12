@@ -133,3 +133,7 @@ What can happen if a CMEK becomes unavailable or permissions are revoked?
 - [ ] I will minimize sensitive data and separate fields by access boundary.
 - [ ] I will keep privileged credentials out of client code and source control.
 - [ ] I will use reviewed cryptographic libraries and plan key recovery before application-side encryption.
+
+## References
+
+- [Firestore security](https://firebase.google.com/docs/firestore/security/overview)
